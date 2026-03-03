@@ -26,3 +26,10 @@
 
  <p>첫째 줄부터 N개의 줄에 오름차순으로 정렬한 결과를 한 줄에 하나씩 출력한다.</p>
 
+
+###한줄 코멘트
+
+ - #include <bits/stdctt.h>를 사용하면 c++ 내 거의 모든 표준 라이브러리 한 번에 사용 가능.
+ - endl사용이 아닌 \n을 사용하면 버퍼를 더 효율적으로 사용 가능. -> endl은 Flush를 사용하기 때문 (Flush = 강제 명령)
+ - std::ios_base::sync_with_stdio(false); std::cin.tie(NULL); 사용하면 입출력 속도 증가 -> c와 c++ 스트림 동기화 끊기 + cin과 cout 묶음 해제
+ - 동적 할당을 위한 vector사용.
