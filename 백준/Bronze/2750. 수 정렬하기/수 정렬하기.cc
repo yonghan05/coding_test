@@ -1,28 +1,22 @@
 #include <iostream>
-#include <vector>
-#include <algorithm>
-
-using namespace std; 
+using namespace std;
 
 int main() {
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
-    
-    int n;
-    cin >> n;
+    int num[2001] = {0}; 
+    int v;
+    cin >> v;
 
-    vector<int> v(n); 
-
-    for(int i = 0; i < n; i++) {
-        cin >> v[i]; 
+    for (int i = 0; i < v; i++) {
+        int a;
+        cin >> a;
+        num[a + 1000]++; 
     }
 
-   
-    sort(v.begin(), v.end()); 
-
-    for(int i = 0; i < n; i++) {
-        cout << v[i] << "\n"; 
+    for (int i = 0; i <= 2000; i++) {
+        if (num[i] != 0) {
+            for (int j = 0; j < num[i]; j++) {
+                cout << i - 1000 << "\n";
+            }
+        }
     }
-
-    return 0;
 }
