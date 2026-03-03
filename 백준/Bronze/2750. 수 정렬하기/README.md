@@ -26,3 +26,9 @@
 
  <p>첫째 줄부터 N개의 줄에 오름차순으로 정렬한 결과를 한 줄에 하나씩 출력한다.</p>
 
+###한줄 코멘트
+ - #include <bits/stdctt.h> 사용 -> c++내 거의 모든 표준 라이브러리 사용 가능
+ - endl대신 "\n"사용 -> endl은 Flush가 작동함 Flush는 강제 작동이라고 생각하면 편함
+ - std::ios_base::sync_with_stdio(false); std::cin.tie(NULL); 사용해 c와 c++ 사이의 스트림을 끊고 cin과 cout의 연결성을 끊음
+ - vector을 사용하는 방법도 있음. vector을 사용해 동적할당을 받고 algorithm 라이브러리를 활용하여 sort사용
+ - 인덱스에 의미부여를 하는 방법도 있음. 인덱스 값이 0보다 큰 수로 바뀌게 되면 인덱스 값을 출력하여 차례대로 정렬하는 방법
